@@ -5,6 +5,7 @@ To connect the Power Meter to a Linux box, one needs to convert the RS-485 Bus P
 To generate a unique device id for the USB port of the RS-485 to USB converter we have to define it's vendor and product id in the definition files for the udev daemon:
 
 > cd /etc/udev/rules.d
+
 > sudo nano 50-usb.rules
 
 enter the following line into the editor
